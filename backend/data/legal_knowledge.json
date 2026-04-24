@@ -1,0 +1,89 @@
+{
+  "domains": {
+    "criminal": {
+      "name": "Criminal Law",
+      "faqs": [
+        {
+          "question": "Can police refuse to register an FIR?",
+          "answer": "No. Under Section 154 of the Code of Criminal Procedure (CrPC), police are legally obligated to register a First Information Report (FIR) when a cognizable offence is reported. Refusing to register an FIR is a punishable offence under Section 166A IPC. If a police officer refuses, you can: (1) Send the complaint in writing by post to the Superintendent of Police under Section 154(3) CrPC, (2) Approach the Executive Magistrate, or (3) File a complaint directly in the Magistrate's Court.",
+          "citations": ["Section 154 CrPC", "Section 166A IPC", "Lalita Kumari v. Govt. of UP (2014)"],
+          "keywords": ["fir", "police", "refuse", "register", "complaint", "report"]
+        },
+        {
+          "question": "What are my rights if I am arrested?",
+          "answer": "Under Article 22 of the Constitution and the CrPC, you have the following rights upon arrest: (1) Right to be informed of the grounds of arrest immediately, (2) Right to consult a lawyer of your choice without undue delay, (3) Right to be produced before a Magistrate within 24 hours, (4) Right to bail in bailable offences, (5) Right to remain silent — you cannot be compelled to be a witness against yourself under Article 20(3).",
+          "citations": ["Article 22 of the Constitution", "Article 20(3)", "Section 50 CrPC", "Section 57 CrPC"],
+          "keywords": ["arrest", "rights", "detained", "custody", "lawyer", "bail"]
+        },
+        {
+          "question": "What is the procedure to file a bribery complaint?",
+          "answer": "To file a bribery complaint: (1) Approach the Anti-Corruption Bureau (ACB) or the Central Bureau of Investigation (CBI) for central government officials, (2) You can also approach the Lokayukta or Vigilance Commission in your state, (3) Under the Prevention of Corruption Act, 1988, demanding or accepting a bribe is a cognizable, non-bailable offence punishable with imprisonment up to 7 years, (4) Collect evidence such as audio/video recordings, witnesses, and documentary proof before filing.",
+          "citations": ["Prevention of Corruption Act 1988", "Section 7 PCA", "Section 13 PCA"],
+          "keywords": ["bribe", "bribery", "corruption", "ACB", "CBI", "lokayukta", "complaint"]
+        },
+        {
+          "question": "How do I file a complaint against police misconduct?",
+          "answer": "For police misconduct: (1) File a written complaint with the Superintendent of Police or Commissioner of Police, (2) Approach the State Police Complaints Authority, (3) File a writ petition in the High Court for serious violations, (4) Approach the National Human Rights Commission (NHRC) if fundamental rights are violated, (5) Lodge a complaint under Section 197 CrPC with the Magistrate.",
+          "citations": ["Section 197 CrPC", "Police Act", "NHRC Act"],
+          "keywords": ["police", "misconduct", "brutality", "harassment", "authority", "human rights"]
+        }
+      ]
+    },
+    "consumer": {
+      "name": "Consumer Protection",
+      "faqs": [
+        {
+          "question": "How do I file a consumer complaint?",
+          "answer": "Under the Consumer Protection Act, 2019: (1) First attempt resolution with the seller/service provider, (2) File online at consumerhelpline.gov.in or the eDaakhil portal, (3) For claims up to ₹1 crore — file at District Consumer Disputes Redressal Commission, (4) ₹1 crore to ₹10 crore — State Commission, (5) Above ₹10 crore — National Commission (NCDRC). You can file within 2 years of the cause of action. No court fee is required for claims up to ₹5 lakhs.",
+          "citations": ["Consumer Protection Act 2019", "Section 35 CPA", "eDaakhil portal"],
+          "keywords": ["consumer", "complaint", "forum", "refund", "defective", "product", "service"]
+        },
+        {
+          "question": "Can I get a refund for a defective product?",
+          "answer": "Yes. Under the Consumer Protection Act, 2019, if a product is defective, you are entitled to: (1) Replacement of the product, (2) Full refund of the price paid, (3) Compensation for any injury caused by the defect. The manufacturer, seller, and service provider are all jointly and severally liable. File the complaint within 2 years. Keep the bill/invoice, warranty card, and document the defect with photographs.",
+          "citations": ["Consumer Protection Act 2019", "Section 2(10) CPA - Product Liability"],
+          "keywords": ["refund", "defective", "product", "replacement", "warranty", "compensation"]
+        }
+      ]
+    },
+    "labour": {
+      "name": "Labour & Employment",
+      "faqs": [
+        {
+          "question": "What is the minimum wage in India?",
+          "answer": "Minimum wages in India are set under the Minimum Wages Act, 1948 and the Code on Wages, 2019. They are determined by the Central and State Governments based on scheduled employment categories. As of 2024, the Central Government's national floor-level minimum wage is approximately ₹176 per day (non-agricultural workers). State governments may set higher rates. Employers paying below minimum wage commit a punishable offence. File a complaint with the Labour Commissioner or Labour Court.",
+          "citations": ["Minimum Wages Act 1948", "Code on Wages 2019", "Section 20 Minimum Wages Act"],
+          "keywords": ["minimum wage", "salary", "payment", "worker", "employer", "labour"]
+        },
+        {
+          "question": "Can an employer terminate employment without notice?",
+          "answer": "Under Indian labour law, an employer cannot terminate employment without following due process: (1) For industrial establishments with 100+ workers — prior government permission required under Industrial Disputes Act, (2) Notice period as per contract or minimum 30 days for permanent workers, (3) Gratuity payable after 5 years of continuous service under Payment of Gratuity Act, (4) For wrongful termination, approach the Labour Court or Industrial Tribunal. The Code on Industrial Relations, 2020 consolidates these provisions.",
+          "citations": ["Industrial Disputes Act 1947", "Payment of Gratuity Act 1972", "Code on Industrial Relations 2020"],
+          "keywords": ["terminate", "fired", "dismissal", "notice", "employment", "job", "unfair"]
+        }
+      ]
+    },
+    "cyber": {
+      "name": "Cyber & Digital Rights",
+      "faqs": [
+        {
+          "question": "What to do if I am a victim of online fraud?",
+          "answer": "If you are a victim of online fraud: (1) Immediately call the National Cyber Crime Helpline: 1930, (2) File a complaint at cybercrime.gov.in within the earliest possible time, (3) If money was deducted, report to your bank immediately and request a chargeback, (4) Block your cards and secure your accounts, (5) Preserve all evidence: screenshots, emails, transaction IDs. Under Section 66D of the IT Act, cheating by personation using a computer resource is punishable with imprisonment up to 3 years.",
+          "citations": ["IT Act 2000", "Section 66D IT Act", "Section 420 IPC", "Cybercrime.gov.in"],
+          "keywords": ["online fraud", "cyber crime", "scam", "phishing", "hacked", "OTP", "UPI", "digital"]
+        }
+      ]
+    },
+    "rights": {
+      "name": "Fundamental Rights",
+      "faqs": [
+        {
+          "question": "What are my fundamental rights under the Indian Constitution?",
+          "answer": "The Indian Constitution guarantees six fundamental rights under Part III: (1) Right to Equality (Articles 14-18) — equality before law, no discrimination on grounds of religion, race, caste, sex, place of birth, (2) Right to Freedom (Articles 19-22) — freedom of speech, movement, profession, and personal liberty, (3) Right against Exploitation (Articles 23-24) — prohibition of forced labour and child labour, (4) Right to Freedom of Religion (Articles 25-28), (5) Cultural and Educational Rights (Articles 29-30), (6) Right to Constitutional Remedies (Article 32) — right to move the Supreme Court for enforcement of fundamental rights.",
+          "citations": ["Article 14-18 Constitution", "Article 19-22 Constitution", "Article 32 Constitution"],
+          "keywords": ["rights", "fundamental", "constitution", "equality", "freedom", "article"]
+        }
+      ]
+    }
+  }
+}

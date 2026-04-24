@@ -1,0 +1,48 @@
+{
+  "law": "Code of Criminal Procedure, 1973 (CrPC)",
+  "jurisdiction": "India",
+  "chunks": [
+    {
+      "law": "Code of Criminal Procedure, 1973 (CrPC)",
+      "section": "Section 154",
+      "topic": "FIR Registration",
+      "jurisdiction": "India",
+      "text": "Section 154 CrPC — Information in Cognizable Cases (FIR): Every information relating to the commission of a cognizable offence, if given orally to an officer in charge of a police station, shall be reduced to writing by him or under his direction, and be read over to the informant. It shall be signed by the informant, and the substance thereof shall be entered in a book kept by such officer in such form as the State Government may prescribe. A copy of the information as recorded shall be given forthwith, free of cost, to the informant. If an officer denies to register a FIR, the informant may send the substance of such information, in writing and by post, to the Superintendent of Police under Section 154(3), who shall either investigate the case or direct investigation. The Lalita Kumari v. Govt. of U.P. (2014) Supreme Court judgment made FIR registration mandatory for all cognizable offences."
+    },
+    {
+      "law": "Code of Criminal Procedure, 1973 (CrPC)",
+      "section": "Section 41",
+      "topic": "Arrest Without Warrant",
+      "jurisdiction": "India",
+      "text": "Section 41 CrPC — Arrest Without Warrant: A police officer may arrest any person without a warrant if the person has committed a cognizable offence. The officer must record written reasons in the case diary. Post the Arnesh Kumar v. State of Bihar (2014) judgment, arrest in cases with punishment below 7 years must be based on necessity — merely committing the offence is not enough. The magistrate must verify the reasons before authorizing detention."
+    },
+    {
+      "law": "Code of Criminal Procedure, 1973 (CrPC)",
+      "section": "Section 50",
+      "topic": "Right to Know Grounds of Arrest",
+      "jurisdiction": "India",
+      "text": "Section 50 CrPC — Person Arrested to be Informed of Grounds: Every police officer arresting any person shall, forthwith communicate to him the full particulars of the offence for which he is arrested or other grounds for such arrest. In cases not involving a non-bailable offence, the arrested person shall be informed of his right to be released on bail."
+    },
+    {
+      "law": "Code of Criminal Procedure, 1973 (CrPC)",
+      "section": "Section 57",
+      "topic": "24-Hour Magistrate Rule",
+      "jurisdiction": "India",
+      "text": "Section 57 CrPC — Person Arrested Not to be Detained More Than 24 Hours: No police officer shall detain in custody a person arrested without warrant for a longer period than under all the circumstances of the case is reasonable, and such period shall not, in the absence of a special order of a Magistrate under Section 167, exceed twenty-four hours exclusive of the time necessary for the journey from the place of arrest to the Magistrate's Court."
+    },
+    {
+      "law": "Code of Criminal Procedure, 1973 (CrPC)",
+      "section": "Section 166A",
+      "topic": "Punishment for Refusing FIR",
+      "jurisdiction": "India",
+      "text": "Section 166A IPC makes it a punishable offence (imprisonment up to 1 year, or fine, or both) for a public servant to knowingly disobey any direction of law which prohibits him from requiring the attendance at any place of any person, or fails to record any information given to him under Section 154. Police officers who refuse to register an FIR can be prosecuted."
+    },
+    {
+      "law": "Code of Criminal Procedure, 1973 (CrPC)",
+      "section": "Section 437",
+      "topic": "Bail in Non-Bailable Offences",
+      "jurisdiction": "India",
+      "text": "Section 437 CrPC — Bail in Non-Bailable Cases: When any person accused of, or suspected of, the commission of any non-bailable offence is arrested or detained without warrant, and is brought before a court other than the High Court or Court of Session, he may be released on bail subject to conditions. The court shall not release a person charged with a cognizable offence punishable with death or imprisonment for life."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "law": "Consumer Protection Act, 2019",
+  "jurisdiction": "India",
+  "chunks": [
+    {
+      "law": "Consumer Protection Act, 2019",
+      "section": "Section 2(7)",
+      "topic": "Definition of Consumer",
+      "jurisdiction": "India",
+      "text": "Section 2(7) Consumer Protection Act 2019 — Definition of Consumer: A consumer is any person who buys any goods or avails any service for consideration, which has been paid or promised or partly paid and partly promised, or under any system of deferred payment. It excludes any person who obtains goods or services for resale or for commercial purpose. E-commerce consumers are explicitly covered under the 2019 Act."
+    },
+    {
+      "law": "Consumer Protection Act, 2019",
+      "section": "Section 35",
+      "topic": "Filing Consumer Complaint",
+      "jurisdiction": "India",
+      "text": "Section 35 Consumer Protection Act 2019 — Complaint Before District Commission: A consumer complaint can be filed before the District Consumer Disputes Redressal Commission if the value of goods or services and compensation claimed does not exceed Rs. 1 Crore. Complaints can be filed on the eDaakhil portal (edaakhil.nic.in) for online filing. No lawyer is required — consumers can represent themselves. Complaint must be filed within 2 years from the date of cause of action."
+    },
+    {
+      "law": "Consumer Protection Act, 2019",
+      "section": "Sections 47-49",
+      "topic": "State and National Commissions",
+      "jurisdiction": "India",
+      "text": "Section 47 — State Commission: Jurisdiction for complaints where value exceeds Rs. 1 Crore but does not exceed Rs. 10 Crore. Section 58 — National Commission: Jurisdiction for complaints exceeding Rs. 10 Crore. Appeals from District Commission go to State Commission, then to National Commission, and finally to the Supreme Court of India. The National Consumer Disputes Redressal Commission (NCDRC) is the highest consumer forum."
+    },
+    {
+      "law": "Consumer Protection Act, 2019",
+      "section": "Section 2(11)",
+      "topic": "Deficiency in Service",
+      "jurisdiction": "India",
+      "text": "Section 2(11) — Deficiency: Any fault, imperfection, shortcoming or inadequacy in the quality, nature and manner of performance which is required to be maintained by or under any law, or has been undertaken to be performed by a person in pursuance of a contract or otherwise. Includes failure to provide services promised, delivery delays, quality defects, unfair trade practices, and restrictive trade practices."
+    }
+  ]
+}

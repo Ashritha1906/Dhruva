@@ -1,0 +1,14 @@
+{
+  "institutions": [
+    {"id": "INST-001", "name": "Hyderabad Central Police Station", "type": "police", "risk_score": 0.89, "complaint_count": 12, "resolved_count": 3, "location": {"lat": 17.3759, "lng": 78.4875, "address": "Nampally, Hyderabad"}, "trend": "increasing"},
+    {"id": "INST-002", "name": "GHMC Mehdipatnam Zone", "type": "municipality", "risk_score": 0.67, "complaint_count": 8, "resolved_count": 2, "location": {"lat": 17.3721, "lng": 78.4581, "address": "Mehdipatnam, Hyderabad"}, "trend": "stable"},
+    {"id": "INST-003", "name": "District Welfare Office", "type": "welfare", "risk_score": 0.42, "complaint_count": 4, "resolved_count": 3, "location": {"lat": 17.3637, "lng": 78.5042, "address": "Malakpet, Hyderabad"}, "trend": "decreasing"},
+    {"id": "INST-004", "name": "Osmania Government Hospital", "type": "healthcare", "risk_score": 0.78, "complaint_count": 9, "resolved_count": 2, "location": {"lat": 17.3899, "lng": 78.4899, "address": "Koti, Hyderabad"}, "trend": "increasing"},
+    {"id": "INST-005", "name": "Hyderabad RTO Office", "type": "transport", "risk_score": 0.55, "complaint_count": 6, "resolved_count": 4, "location": {"lat": 17.3959, "lng": 78.4845, "address": "Abids, Hyderabad"}, "trend": "stable"},
+    {"id": "INST-006", "name": "Labour Department, Patancheru", "type": "labour", "risk_score": 0.84, "complaint_count": 7, "resolved_count": 1, "location": {"lat": 17.5022, "lng": 78.3247, "address": "Patancheru, Hyderabad"}, "trend": "increasing"},
+    {"id": "INST-007", "name": "District Consumer Forum", "type": "consumer", "risk_score": 0.33, "complaint_count": 5, "resolved_count": 4, "location": {"lat": 17.4282, "lng": 78.4518, "address": "Jubilee Hills, Hyderabad"}, "trend": "decreasing"},
+    {"id": "INST-008", "name": "SBI Somajiguda Branch", "type": "finance", "risk_score": 0.71, "complaint_count": 6, "resolved_count": 2, "location": {"lat": 17.4156, "lng": 78.4739, "address": "Somajiguda, Hyderabad"}, "trend": "stable"},
+    {"id": "INST-009", "name": "Govt High School, Miyapur", "type": "education", "risk_score": 0.48, "complaint_count": 3, "resolved_count": 2, "location": {"lat": 17.4589, "lng": 78.3741, "address": "Miyapur, Hyderabad"}, "trend": "decreasing"},
+    {"id": "INST-010", "name": "Rajiv Gandhi International Airport Customs", "type": "customs", "risk_score": 0.91, "complaint_count": 5, "resolved_count": 0, "location": {"lat": 17.2403, "lng": 78.4294, "address": "Shamshabad, Hyderabad"}, "trend": "increasing"}
+  ]
+}

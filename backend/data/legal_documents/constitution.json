@@ -1,0 +1,48 @@
+{
+  "law": "Constitution of India & Fundamental Rights",
+  "jurisdiction": "India",
+  "chunks": [
+    {
+      "law": "Constitution of India",
+      "section": "Article 14",
+      "topic": "Right to Equality",
+      "jurisdiction": "India",
+      "text": "Article 14 — Right to Equality: The State shall not deny to any person equality before the law or the equal protection of the laws within the territory of India. This includes equal treatment regardless of caste, religion, sex, or place of birth. Discriminatory treatment by government officials, police, or public institutions can be challenged under Article 14 in High Courts (Article 226) or the Supreme Court (Article 32)."
+    },
+    {
+      "law": "Constitution of India",
+      "section": "Article 19",
+      "topic": "Freedom of Speech and Expression",
+      "jurisdiction": "India",
+      "text": "Article 19 — Right to Freedom: Citizens have the right to freedom of speech and expression, assembly, association, movement, residence, and profession. Reasonable restrictions can be imposed in the interests of sovereignty, public order, or morality. Whistleblowers reporting corruption are protected — The Whistle Blowers Protection Act 2014 protects persons making public interest disclosures."
+    },
+    {
+      "law": "Constitution of India",
+      "section": "Article 20",
+      "topic": "Right Against Self-Incrimination",
+      "jurisdiction": "India",
+      "text": "Article 20(3) — Right Against Self-Incrimination: No person accused of any offence shall be compelled to be a witness against himself. You have the right to remain silent when arrested. Police cannot compel you to confess or self-incriminate. Any confession obtained through coercion is inadmissible in court."
+    },
+    {
+      "law": "Constitution of India",
+      "section": "Article 21",
+      "topic": "Right to Life and Personal Liberty",
+      "jurisdiction": "India",
+      "text": "Article 21 — Right to Life and Personal Liberty: No person shall be deprived of his life or personal liberty except according to procedure established by law. This includes the right to live with dignity, right to health, right to livelihood, and right to a fair trial. Illegal detention, torture in custody, denial of medical care, and inhuman treatment all violate Article 21 and can be challenged through a writ petition of Habeas Corpus."
+    },
+    {
+      "law": "Constitution of India",
+      "section": "Article 22",
+      "topic": "Right Against Arbitrary Arrest",
+      "jurisdiction": "India",
+      "text": "Article 22 — Protection Against Arrest and Detention: (1) No person who is arrested shall be detained in custody without being informed of the grounds of such arrest. (2) Every arrested person shall have the right to consult and be defended by a legal practitioner of his choice. (3) Every arrested person shall be produced before the nearest magistrate within 24 hours. (4) No person shall be detained in custody beyond said period without authority of a magistrate."
+    },
+    {
+      "law": "Constitution of India",
+      "section": "Articles 32 and 226",
+      "topic": "Writs — Constitutional Remedies",
+      "jurisdiction": "India",
+      "text": "Article 32 (Supreme Court) and Article 226 (High Courts) — Constitutional Remedies: Citizens can approach High Courts and the Supreme Court if their fundamental rights are violated. Available writs include: (1) Habeas Corpus — illegal detention/custody; (2) Mandamus — to compel a public officer to perform their duty; (3) Certiorari — to quash illegal orders; (4) Prohibition — to prevent courts/tribunals from exceeding jurisdiction; (5) Quo Warranto — to challenge unlawful occupation of a public office."
+    }
+  ]
+}

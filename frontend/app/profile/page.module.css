@@ -1,0 +1,219 @@
+.page {
+  padding-top: 140px;
+  min-height: 100vh;
+  padding-bottom: 80px;
+  background: radial-gradient(circle at 10% 10%, rgba(139, 92, 246, 0.03) 0%, transparent 40%),
+              radial-gradient(circle at 90% 90%, rgba(14, 165, 233, 0.03) 0%, transparent 40%);
+}
+
+.profileGrid {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 32px;
+  align-items: start;
+}
+
+.sidebarCard {
+  text-align: center;
+  padding: 40px 32px !important;
+}
+
+.avatar {
+  width: 100px;
+  height: 100px;
+  background: var(--gradient-brand);
+  border-radius: 35% 65% 70% 30% / 30% 30% 70% 70%;
+  margin: 0 auto 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  box-shadow: 0 10px 40px rgba(139, 92, 246, 0.4);
+  animation: morph 8s ease-in-out infinite;
+}
+
+@keyframes morph {
+  0% { border-radius: 35% 65% 70% 30% / 30% 30% 70% 70%; }
+  50% { border-radius: 70% 30% 30% 70% / 70% 70% 30% 30%; }
+  100% { border-radius: 35% 65% 70% 30% / 30% 30% 70% 70%; }
+}
+
+.username {
+  font-family: 'Outfit', sans-serif;
+  font-size: 24px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.nodeId {
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--violet);
+  letter-spacing: 0.1em;
+  background: rgba(139, 92, 246, 0.1);
+  padding: 6px 12px;
+  border-radius: var(--radius-full);
+  display: inline-block;
+  margin-bottom: 24px;
+}
+
+.badgeGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  text-align: left;
+}
+
+.profileBadge {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.profileBadge svg { color: var(--violet); }
+
+.mainSection {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.metricRow {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.metricCard {
+  padding: 24px !important;
+}
+
+.metricValue {
+  font-family: 'Outfit', sans-serif;
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 4px;
+}
+
+.metricLabel {
+  font-size: 14px;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.activityCard {
+  padding: 0 !important;
+  overflow: hidden;
+}
+
+.cardHeader {
+  padding: 24px 32px;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cardTitle {
+  font-family: 'Outfit', sans-serif;
+  font-size: 18px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.activityList {
+  display: flex;
+  flex-direction: column;
+}
+
+.activityItem {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px 32px;
+  border-bottom: 1px solid var(--border);
+  transition: var(--transition);
+}
+
+.activityItem:hover {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.activityItem:last-child { border-bottom: none; }
+
+.activityIcon {
+  width: 40px;
+  height: 40px;
+  background: rgba(139, 92, 246, 0.1);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--violet);
+  flex-shrink: 0;
+}
+
+.activityContent { flex: 1; }
+
+.activityMeta {
+  display: flex;
+  gap: 12px;
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-bottom: 4px;
+  font-weight: 600;
+}
+
+.activityText {
+  font-size: 15px;
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.securityCard {
+  padding: 32px !important;
+}
+
+.securityStatus {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px;
+  background: rgba(16, 185, 129, 0.05);
+  border: 1px solid rgba(16, 185, 129, 0.2);
+  border-radius: 16px;
+  color: #6ee7b7;
+}
+
+.statusIcon {
+  width: 48px;
+  height: 48px;
+  background: rgba(16, 185, 129, 0.1);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.statusInfo h4 { margin-bottom: 4px; font-weight: 800; }
+.statusInfo p { font-size: 13px; opacity: 0.8; }
+
+.emptyState {
+  padding: 60px 32px;
+  text-align: center;
+  color: var(--text-muted);
+}
+
+@media (max-width: 1024px) {
+  .profileGrid { grid-template-columns: 1fr; }
+  .metricRow { grid-template-columns: 1fr; }
+}

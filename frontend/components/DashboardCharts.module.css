@@ -1,0 +1,7 @@
+.chartsGrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 0; }
+.chartCard { padding: 24px; }
+.chartTitle { font-family: 'Outfit', sans-serif; font-size: 15px; font-weight: 700; margin-bottom: 20px; color: var(--text-secondary); letter-spacing: 0.05em; text-transform: uppercase; }
+.chartWrap { position: relative; height: 220px; display: flex; align-items: center; justify-content: center; }
+.chartWrap canvas { max-height: 220px; filter: drop-shadow(0 0 10px rgba(139, 92, 246, 0.2)); }
+
+@media (max-width: 900px) { .chartsGrid { grid-template-columns: 1fr; } }

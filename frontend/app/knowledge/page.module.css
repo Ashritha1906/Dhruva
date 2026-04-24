@@ -1,0 +1,303 @@
+.page { 
+  padding-top: 120px; 
+  min-height: 100vh; 
+  padding-bottom: 100px; 
+  background: var(--bg-base);
+  position: relative;
+}
+
+.header { 
+  text-align: center; 
+  margin-bottom: 80px; 
+}
+
+.header h1 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 42px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin-bottom: 12px;
+}
+
+.searchSection { 
+  max-width: 900px; 
+  margin: 0 auto 64px; 
+  position: relative;
+  z-index: 10;
+}
+
+.searchForm { 
+  display: flex; 
+  gap: 16px; 
+  margin-bottom: 24px; 
+  align-items: stretch;
+}
+
+.searchWrapper { 
+  flex: 1; 
+  position: relative; 
+}
+
+.searchIcon { 
+  position: absolute; 
+  left: 20px; 
+  top: 50%; 
+  transform: translateY(-50%); 
+  color: var(--violet); 
+}
+
+.searchInput { 
+  padding-left: 60px !important; 
+  height: 64px; 
+  font-size: 17px; 
+  width: 100%; 
+  border-radius: var(--radius-xl); 
+  border: 1px solid var(--border-bright); 
+  background: rgba(255, 255, 255, 0.08); 
+  color: var(--text-primary); 
+  transition: var(--transition); 
+  backdrop-filter: blur(16px);
+  font-family: 'Inter', sans-serif;
+}
+
+.searchInput:focus { 
+  border-color: var(--violet); 
+  background: rgba(255, 255, 255, 0.04);
+  box-shadow: 0 0 30px rgba(139, 92, 246, 0.15); 
+  outline: none; 
+}
+
+.statusRow { 
+  display: flex; 
+  align-items: center; 
+  justify-content: space-between; 
+  padding: 0 8px; 
+}
+
+.statusBadge { 
+  display: flex; 
+  align-items: center; 
+  gap: 10px; 
+  font-size: 13px; 
+  color: var(--text-muted); 
+  font-weight: 600; 
+}
+
+.statusDot { 
+  width: 10px; height: 10px; 
+  background: var(--emerald); 
+  border-radius: 50%; 
+  box-shadow: 0 0 12px var(--emerald); 
+  animation: pulse-glow 2s infinite;
+}
+
+.ingestBtn { 
+  display: flex; 
+  align-items: center; 
+  gap: 8px; 
+  background: rgba(255, 255, 255, 0.03); 
+  border: 1px solid var(--border); 
+  border-radius: var(--radius-md); 
+  padding: 8px 16px; 
+  color: var(--text-secondary); 
+  font-size: 13px; 
+  font-weight: 700; 
+  cursor: pointer; 
+  transition: var(--transition); 
+}
+.ingestBtn:hover { 
+  border-color: var(--violet); 
+  color: var(--violet); 
+  background: rgba(139, 92, 246, 0.05); 
+}
+.ingestBtn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.errorBox { 
+  display: flex; 
+  align-items: center; 
+  gap: 12px; 
+  padding: 20px; 
+  background: rgba(244, 63, 94, 0.08); 
+  border: 1px solid rgba(244, 63, 94, 0.2); 
+  border-radius: var(--radius-lg); 
+  color: #fda4af; 
+  margin-bottom: 40px; 
+  font-size: 15px; 
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.resultsGrid { 
+  display: grid; 
+  grid-template-columns: repeat(auto-fill, minmax(380px, 1fr)); 
+  gap: 32px; 
+}
+
+.docCard { 
+  padding: 32px; 
+  display: flex; 
+  flex-direction: column; 
+  gap: 20px; 
+  transition: var(--transition); 
+}
+.docCard:hover { 
+  transform: translateY(-6px); 
+  border-color: var(--border-bright); 
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+.docHeader { 
+  display: flex; 
+  align-items: center; 
+  justify-content: space-between; 
+}
+
+.docLaw { 
+  display: flex; 
+  align-items: center; 
+  gap: 8px; 
+  font-size: 12px; 
+  font-weight: 800; 
+  color: var(--violet); 
+  text-transform: uppercase; 
+  letter-spacing: 0.1em; 
+}
+
+.relevance { 
+  font-size: 11px; 
+  font-weight: 800; 
+  color: var(--emerald); 
+  background: rgba(16, 185, 129, 0.1); 
+  padding: 4px 12px; 
+  border-radius: var(--radius-full); 
+  letter-spacing: 0.05em;
+}
+
+.docSection { 
+  font-family: 'Outfit', sans-serif; 
+  font-size: 20px; 
+  font-weight: 700; 
+  color: var(--text-primary); 
+  line-height: 1.4;
+}
+
+.docTopic { 
+  font-size: 13px; 
+  color: var(--text-muted); 
+  font-weight: 700; 
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.docText { 
+  font-size: 15px; 
+  color: var(--text-secondary); 
+  line-height: 1.7; 
+  display: -webkit-box; 
+  -webkit-line-clamp: 4; 
+  -webkit-box-orient: vertical; 
+  overflow: hidden; 
+}
+
+.docFooter { 
+  display: flex; 
+  align-items: center; 
+  justify-content: space-between; 
+  margin-top: auto; 
+  padding-top: 20px; 
+  border-top: 1px solid var(--border); 
+}
+
+.jurisdiction { 
+  font-size: 12px; 
+  font-weight: 700; 
+  color: var(--text-muted); 
+  text-transform: uppercase;
+}
+
+.viewMore { 
+  display: flex; 
+  align-items: center; 
+  gap: 8px; 
+  background: transparent; 
+  border: none; 
+  font-size: 13px; 
+  font-weight: 800; 
+  color: var(--violet); 
+  cursor: pointer; 
+  transition: var(--transition); 
+}
+.viewMore:hover { 
+  transform: translateX(4px);
+  color: var(--text-primary);
+}
+
+.loadingState, .emptyState { 
+  grid-column: 1 / -1; 
+  display: flex; 
+  flex-direction: column; 
+  align-items: center; 
+  justify-content: center; 
+  padding: 120px 0; 
+  color: var(--text-muted); 
+  gap: 20px; 
+}
+
+.loadingState p, .emptyState p { 
+  font-family: 'Outfit', sans-serif;
+  font-size: 18px; 
+  font-weight: 600; 
+  color: var(--text-primary);
+}
+
+.introStats { 
+  display: grid; 
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 32px; 
+  margin-top: 60px; 
+}
+
+.introCard { 
+  padding: 40px 32px; 
+  text-align: center; 
+  display: flex; 
+  flex-direction: column; 
+  align-items: center; 
+  gap: 20px; 
+}
+
+.introIcon { 
+  width: 64px; height: 64px; 
+  background: rgba(139, 92, 246, 0.08); 
+  border-radius: 20px; 
+  display: flex; align-items: center; justify-content: center; 
+  color: var(--violet); 
+  box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+}
+
+.introCard h3 { 
+  font-family: 'Outfit', sans-serif; 
+  font-size: 20px; 
+  font-weight: 700; 
+  color: var(--text-primary);
+}
+
+.introCard p { 
+  font-size: 15px; 
+  color: var(--text-secondary); 
+  line-height: 1.6; 
+}
+
+.spin { animation: spin 1s linear infinite; }
+
+@media (max-width: 1000px) {
+  .introStats { grid-template-columns: 1fr; }
+  .searchSection { padding: 0 20px; }
+}
+
+@media (max-width: 768px) {
+  .searchForm { flex-direction: column; }
+  .searchInput { height: 56px; }
+  .resultsGrid { grid-template-columns: 1fr; }
+}
